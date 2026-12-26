@@ -299,3 +299,8 @@ footer p{color:#9d907a;font-size:13px;max-width:760px}
 @media (max-width:900px){.card-grid{grid-template-columns:repeat(2,1fr)}.comics-band{grid-template-columns:1fr}}
 
 @media (max-width:640px){.card-slot .tag,.ctag,.card-grid .tag,.cg-tag{max-width:96%!important;white-space:normal!important;text-align:center!important;line-height:1.15!important;font-size:9px!important;padding:4px 8px!important;letter-spacing:.06em!important;}}
+
+/* v2.7 flagship studio packaging cards */
+.sku{background:linear-gradient(180deg,#120b07 0%,#080503 68%,#130c08 100%)!important;border:1px solid rgba(226,176,79,.38)!important;border-radius:18px;box-shadow:0 24px 52px rgba(0,0,0,.62),inset 0 1px 0 rgba(255,228,166,.14);overflow:hidden}
+.sku img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#140d08;border-bottom:1px solid rgba(226,176,79,.22)}
+.sku figcaption{background:linear-gradient(180deg,#0e0906 0%,#160e09 100%);padding:18px 22px 22px}
