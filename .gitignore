@@ -1,2 +1,6 @@
 qa-renders/
 .DS_Store
+_src/
+scripts/__pycache__/
+qa_renders/
+scripts/
