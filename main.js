@@ -21,7 +21,7 @@ function bindReveal(root){
 
 /* ember + mist particles */
 var cv = document.getElementById('embers');
-if (cv && !reduce) {
+if (false && cv && !reduce) { /* v3: ember rendering moved to app.js */
   var cx = cv.getContext('2d'), W = 0, H = 0, P = [], dpr = Math.min(2, window.devicePixelRatio || 1);
   function size(){ W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr,0,0,dpr,0,0); }
   size(); window.addEventListener('resize', size);

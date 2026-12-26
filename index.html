@@ -4,15 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#120c07">
+<meta name="theme-color" content="#070d14">
 <link rel="icon" href="assets/rag/royal-authority-logo.png">
 <title>Valheim: The Trading Card Game | Licensing Proposal for Iron Gate Studio</title>
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <script>document.documentElement.classList.add('js');try{if(!localStorage.getItem('coc_email'))document.documentElement.classList.add('coc-locked')}catch(e){document.documentElement.classList.add('coc-locked')}</script>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
+<div class="aurora" aria-hidden="true"><i class="au au1"></i><i class="au au2"></i><i class="au au3"></i></div>
 <canvas id="embers" aria-hidden="true"></canvas>
 
 <header class="bar">
@@ -38,6 +39,23 @@
 <nav class="mobile-nav" id="mobile-nav" aria-label="Jump to section">
   <a href="#opportunity">Opportunity</a><a href="#engine">Engine</a><a href="#cards">Cards</a><a href="#gameplay">Gameplay</a><a href="#products">Products</a><a href="#synergy">Physical + Digital</a><a href="#gtm">Go-To-Market</a><a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#contact">Contact</a>
 </nav>
+
+<div class="biome-rail" id="biome-rail" aria-label="Biome progression">
+  <div class="br-inner">
+    <span class="br-label">Biome</span>
+    <ol class="br-track">
+      <li data-biome="meadows"><i class="br-node" aria-hidden="true"></i><span>Meadows</span></li>
+      <li data-biome="blackforest"><i class="br-node" aria-hidden="true"></i><span>Black Forest</span></li>
+      <li data-biome="swamp"><i class="br-node" aria-hidden="true"></i><span>Swamp</span></li>
+      <li data-biome="mountain"><i class="br-node" aria-hidden="true"></i><span>Mountain</span></li>
+      <li data-biome="plains"><i class="br-node" aria-hidden="true"></i><span>Plains</span></li>
+      <li data-biome="mistlands"><i class="br-node" aria-hidden="true"></i><span>Mistlands</span></li>
+      <li data-biome="ashlands"><i class="br-node" aria-hidden="true"></i><span>Ashlands</span></li>
+    </ol>
+    <span class="br-now" id="br-now">Meadows</span>
+  </div>
+  <span class="br-fill" id="br-fill" aria-hidden="true"></span>
+</div>
 
 <section class="hero" id="top">
   <div class="hero-bg"></div>
@@ -69,6 +87,28 @@
 </section>
 
 <section class="s s-meadows" id="opportunity">
+  <div class="veg-mark veg-tr" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
   <div class="wrap">
     <div class="k rv"><span class="marker">1</span>The Opportunity</div>
     <h2 class="rv" style="--d:1">A beloved survival saga<br><span class="y">built for the tabletop.</span></h2>
@@ -102,6 +142,61 @@
       <div class="eng rv" style="--d:1"><small>RESOURCE SYSTEM</small><h3>Comfort &amp; Feast Stamina</h3><p>No dead land draws. Every Dawn your Stamina refills to your Comfort Level. Homestead Structures raise Comfort while they stand, and Food in your Food Bar grants ongoing Stamina and max Health.</p></div>
       <div class="eng rv" style="--d:2"><small>DUAL WIN CONDITIONS</small><h3>Viking's Fall or the Stones</h3><p>Reduce the opposing Viking to 0 Health, or defeat and hang 3 Forsaken Boss Trophies on your Sacrificial Stones for a Sacrificial Stones Victory.</p></div>
     </div>
+    <div class="hud-showcase rv" id="hud">
+      <div class="veg-mark veg-hud" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
+      <div class="hud-head">
+        <small>VALHEIM HUD &middot; BROUGHT TO THE TABLE</small>
+        <h3>Food Bar, Stamina &amp; the Sacrificial Stones</h3>
+        <p>The two systems every Viking knows by heart, rebuilt as tabletop mechanics. Tap a food slot or a Forsaken trophy to see the HUD respond.</p>
+      </div>
+      <div class="hud-grid">
+        <div class="hud-panel hud-food" id="hud-food">
+          <div class="hud-panel-top"><span class="hud-title">3-Slot Food Bar</span><span class="hud-live"><i></i>Live HUD</span></div>
+          <div class="food-slots" role="group" aria-label="Food slots">
+            <button type="button" class="food-slot on" data-food="honey" data-stam="35" data-hp="10" aria-pressed="true"><span class="food-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 14h18l3 6c2 3 3 6 3 10 0 8-5 13-15 13S9 38 9 30c0-4 1-7 3-10z" fill="#e8a02a" stroke="#6e3f0a" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 12h22v5H13z" fill="#c98a3a" stroke="#6e3f0a" stroke-width="2" stroke-linejoin="round"/><path d="M15 9h18v3H15z" fill="#f2c46a" stroke="#6e3f0a" stroke-width="1.6"/><path d="M14 25c3 2 17 2 20 0v6c0 5-4 8-10 8s-10-3-10-8z" fill="#ffd35c" opacity=".9"/><path d="M16 22c1-3 2-5 4-6" stroke="#fff1bf" stroke-width="2" stroke-linecap="round"/><path d="M30 33c0 3-1 5-2 6" stroke="#c97a12" stroke-width="2" stroke-linecap="round"/></svg></span><b>Honey</b><em>+35 Stamina</em></button>
+            <button type="button" class="food-slot on" data-food="stew" data-stam="15" data-hp="45" aria-pressed="true"><span class="food-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 22h34c0 10-7 17-17 17S7 32 7 22z" fill="#8a5a2b" stroke="#3d2410" stroke-width="2.2" stroke-linejoin="round"/><ellipse cx="24" cy="22" rx="17" ry="5" fill="#c8763a" stroke="#3d2410" stroke-width="2"/><circle cx="18" cy="22" r="2.6" fill="#e9c27a"/><circle cx="27" cy="21" r="2.2" fill="#7fae45"/><circle cx="31" cy="23.5" r="1.8" fill="#e9c27a"/><path d="M18 14c-2-3 2-4 0-8M25 14c-2-3 2-4 0-8M32 14c-2-3 2-4 0-8" fill="none" stroke="#d9e6ee" stroke-width="1.8" stroke-linecap="round" opacity=".85"/><path d="M17 39h14v3H17z" fill="#5a3717"/></svg></span><b>Deer Stew</b><em>+45 Health</em></button>
+            <button type="button" class="food-slot on" data-food="sausage" data-stam="20" data-hp="55" aria-pressed="true"><span class="food-ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 31c-3-7 2-16 11-18 10-2 20 3 21 10 1 6-5 10-11 9-4-.6-6-3-9-2-4 1-3 6-7 6-2 0-4-2-5-5z" fill="#b5502f" stroke="#4a1c0e" stroke-width="2.2" stroke-linejoin="round"/><path d="M15 26c2-5 7-8 13-8" fill="none" stroke="#e58a62" stroke-width="2.2" stroke-linecap="round"/><path d="M39 17l4-3M40 22h5" stroke="#4a1c0e" stroke-width="2" stroke-linecap="round"/><path d="M8 33l-3 4" stroke="#4a1c0e" stroke-width="2" stroke-linecap="round"/></svg></span><b>Sausages</b><em>+55 Health</em></button>
+          </div>
+          <div class="hud-bars">
+            <div class="hud-bar hp"><div class="hb-top"><span>Health</span><b id="hud-hp-val">135</b></div><div class="hb-track"><i id="hud-hp" style="width:100%"></i><span class="hb-gloss"></span></div></div>
+            <div class="hud-bar st"><div class="hb-top"><span>Stamina</span><b id="hud-st-val">120</b></div><div class="hb-track"><i id="hud-st" style="width:100%"></i><span class="hb-gloss"></span></div></div>
+          </div>
+          <p class="hud-note" id="hud-food-note">Three foods slotted. Feast keeps Health and Stamina topped up each Dawn.</p>
+        </div>
+        <div class="hud-panel hud-altar" id="hud-altar">
+          <div class="hud-panel-top"><span class="hud-title">Sacrificial Stones</span><span class="hud-live"><i></i>Forsaken Powers</span></div>
+          <div class="altar" role="group" aria-label="Forsaken trophy slots">
+            <button type="button" class="altar-stone on" data-boss="Eikthyr" data-power="Eikthyr Power Ready" data-desc="Less Stamina to run and jump. In the TCG, your units pay less Stamina to Raid." aria-pressed="true"><span class="stone-ico"><svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M25 30c-5 0-9-3-10-8M22 26c-4-1-6-4-6-8M19 22c-3-2-4-5-3-8"/><path d="M31 30c5 0 9-3 10-8M34 26c4-1 6-4 6-8M37 22c3-2 4-5 3-8"/><path d="M15 14l-3-3M41 14l3-3"/></g><path d="M22 27c0-3 2-5 6-5s6 2 6 5l-1 9c-.3 3-2 5-5 5s-4.7-2-5-5z" fill="currentColor"/><path d="M23 31l-4 2M33 31l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="25.5" cy="31" r="1.3" fill="#07111a"/><circle cx="30.5" cy="31" r="1.3" fill="#07111a"/><path d="M25 41h6v6h-6z" fill="currentColor" opacity=".85"/></svg></span><span class="stone-ring" aria-hidden="true"></span><b>Eikthyr</b></button>
+            <button type="button" class="altar-stone" data-boss="The Elder" data-power="Elder Power Ready" data-desc="Faster woodcutting. In the TCG, Structures you build raise Comfort sooner." aria-pressed="false"><span class="stone-ico"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 5c-3 7-9 9-9 16 0 3 1 5 3 6-4 0-7-3-8-6-2 4-2 8 1 11 3 3 6 4 9 4v5h-6v5h20v-5h-6v-5c3 0 6-1 9-4 3-3 3-7 1-11-1 3-4 6-8 6 2-1 3-3 3-6 0-7-6-9-9-16z" fill="currentColor"/><circle cx="24.5" cy="25" r="2" fill="#07111a"/><circle cx="31.5" cy="25" r="2" fill="#07111a"/><path d="M25 30c2 1.5 4 1.5 6 0" stroke="#07111a" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></span><span class="stone-ring" aria-hidden="true"></span><b>The Elder</b></button>
+            <button type="button" class="altar-stone" data-boss="Bonemass" data-power="Bonemass Power Ready" data-desc="Resistance to blunt, slash, and pierce. In the TCG, your Viking takes less damage from attacks." aria-pressed="false"><span class="stone-ico"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 8c9 0 15 6 15 14 0 5-2 8-4 10v5c0 2-1 3-3 3H20c-2 0-3-1-3-3v-5c-2-2-4-5-4-10 0-8 6-14 15-14z" fill="currentColor"/><ellipse cx="22" cy="24" rx="3.6" ry="4.2" fill="#07111a"/><ellipse cx="34" cy="24" rx="3.6" ry="4.2" fill="#07111a"/><path d="M28 29l-2.4 4.5h4.8z" fill="#07111a"/><path d="M22 40v-4M26 40v-4M30 40v-4M34 40v-4" stroke="#07111a" stroke-width="1.6"/><path d="M12 44c4-3 8-2 10 1M44 44c-4-3-8-2-10 1" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M17 46h22v4H17z" fill="currentColor" opacity=".8"/></svg></span><span class="stone-ring" aria-hidden="true"></span><b>Bonemass</b></button>
+          </div>
+          <div class="altar-status" id="altar-status" aria-live="polite"><span class="as-rune" aria-hidden="true"></span><div><b id="altar-power">Eikthyr Power Ready</b><span id="altar-desc">Less Stamina to run and jump. In the TCG, your units pay less Stamina to Raid.</span></div></div>
+          <p class="hud-note">Hang 3 Forsaken Trophies on your Sacrificial Stones to claim a Sacrificial Stones Victory.</p>
+        </div>
+      </div>
+    </div>
+
     <div class="k rv" style="margin-top:46px">Five Valheim-Native Keywords</div>
     <div class="kw-grid">
       <div class="kw rv"><b>Comfort X</b><p>Raises your Comfort Dial (max Stamina per turn) by X while this Structure remains in play.</p></div>
@@ -114,6 +209,28 @@
 </section>
 
 <section class="s s-swamp" id="cards">
+  <div class="veg-mark veg-tr" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
   <div class="wrap">
     <div class="k rv"><span class="marker">3</span>Print-Ready Sample Cards</div>
     <h2 class="rv" style="--d:1">Official Valheim art,<br><span class="y">one flagship card per rarity tier.</span></h2>
@@ -171,15 +288,37 @@
 </section>
 
 <section class="s s-plains" id="products">
+  <div class="veg-mark veg-tl" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
   <div class="wrap">
     <div class="k rv"><span class="marker">5</span>Product Lineup</div>
     <h2 class="rv" style="--d:1">Four shelf-ready SKUs<br><span class="y">for every Viking.</span></h2>
     <div class="tape"></div>
     <div class="sku-grid">
-      <figure class="sku rv"><img src="assets/packaging/sku-booster-pack.webp?v=7" alt="Valheim TCG booster packs" loading="lazy"><figcaption><b>Booster Pack</b><span>12 cards per pack: 7 Commons, 3 Uncommons, 1 Rare or Mythic, and 1 guaranteed Foil or Collector Tier slot.</span></figcaption></figure>
-      <figure class="sku rv" style="--d:1"><img src="assets/packaging/sku-booster-box.webp?v=7" alt="Valheim TCG booster display" loading="lazy"><figcaption><b>Booster Display</b><span>24 booster packs in an open-tray counter display built for game store shelves.</span></figcaption></figure>
-      <figure class="sku rv"><img src="assets/packaging/sku-starter-decks.webp?v=7" alt="Valheim TCG starter decks" loading="lazy"><figcaption><b>Starter Decks</b><span>Meadows &amp; Forge and Black Forest &amp; Fjord: two 50-card ready-to-play decks, each with its Viking Avatar.</span></figcaption></figure>
-      <figure class="sku rv" style="--d:1"><img src="assets/packaging/sku-collector-box.webp?v=7" alt="Valheim TCG collector launch box" loading="lazy"><figcaption><b>Collector Launch Box</b><span>A premium launch edition with official Valheim art and fanned chase promo cards.</span></figcaption></figure>
+      <figure class="sku rv"><img src="assets/packaging/sku-booster-pack.webp?v=8" alt="Valheim TCG booster packs" loading="lazy"><figcaption><b>Booster Pack</b><span>12 cards per pack: 7 Commons, 3 Uncommons, 1 Rare or Mythic, and 1 guaranteed Foil or Collector Tier slot.</span></figcaption></figure>
+      <figure class="sku rv" style="--d:1"><img src="assets/packaging/sku-booster-box.webp?v=8" alt="Valheim TCG booster display" loading="lazy"><figcaption><b>Booster Display</b><span>24 booster packs in an open-tray counter display built for game store shelves.</span></figcaption></figure>
+      <figure class="sku rv"><img src="assets/packaging/sku-starter-decks.webp?v=8" alt="Valheim TCG starter decks" loading="lazy"><figcaption><b>Starter Decks</b><span>Meadows &amp; Forge and Black Forest &amp; Fjord: two 50-card ready-to-play decks, each with its Viking Avatar.</span></figcaption></figure>
+      <figure class="sku rv" style="--d:1"><img src="assets/packaging/sku-collector-box.webp?v=8" alt="Valheim TCG collector launch box" loading="lazy"><figcaption><b>Collector Launch Box</b><span>A premium launch edition with official Valheim art and fanned chase promo cards.</span></figcaption></figure>
     </div>
     <div class="k rv" style="margin-top:46px">Two Playable Starter Decks</div>
     <div class="decks">
@@ -257,6 +396,28 @@
 </section>
 
 <section class="s s-oak" id="team">
+  <div class="veg-mark veg-center" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
   <div class="wrap">
     <div class="k rv center"><span class="marker">9</span>Track Record &amp; Leadership</div>
     <div class="rag-center rv"><img src="assets/rag/rag-inverse.png" alt="Royal Authority Games logo"></div>
@@ -323,6 +484,28 @@
 
 <section class="contact" id="contact">
   <div class="contact-bg"></div>
+  <div class="veg-mark veg-contact" aria-hidden="true"><svg class="veg-svg" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="100" r="92" stroke-width="1.4" opacity=".7"/>
+    <circle cx="100" cy="100" r="80" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+    <circle cx="100" cy="100" r="12"/>
+    <circle cx="100" cy="100" r="5" fill="currentColor"/>
+    <g class="vegarm">
+      <path d="M100 88 L100 14"/>
+      <path d="M100 30 L90 20 M100 30 L110 20"/>
+      <path d="M100 44 L86 30 M100 44 L114 30"/>
+      <path d="M100 58 L92 50 M100 58 L108 50"/>
+      <path d="M100 14 L94 8 M100 14 L106 8"/>
+    </g>
+    <g class="vegarm" transform="rotate(45 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(90 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(135 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(180 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(225 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(270 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+    <g class="vegarm" transform="rotate(315 100 100)"><path d="M100 88 L100 14"/><path d="M100 30 L90 20 M100 30 L110 20"/><path d="M100 44 L86 30 M100 44 L114 30"/><path d="M100 58 L92 50 M100 58 L108 50"/><path d="M100 14 L94 8 M100 14 L106 8"/></g>
+  </g>
+</svg></div>
   <div class="wrap">
     <div class="k rv center">Next Step</div>
     <div class="lockup small rv"><img class="vlogo" src="assets/official/logo-valheim.png" alt="Valheim"><span class="tcg-pill">Trading Card Game</span></div>
@@ -515,6 +698,7 @@ html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>he
 })();
 </script>
 <script src="data.js?v=6"></script>
-<script src="main.js?v=2"></script>
+<script src="main.js?v=8"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
