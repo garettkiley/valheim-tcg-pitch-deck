@@ -297,3 +297,5 @@ footer p{color:#9d907a;font-size:13px;max-width:760px}
 .cb-copy h3{font-size:26px;color:var(--gold2);margin-bottom:10px}
 .cb-copy p{color:var(--mut);font-size:15.5px}
 @media (max-width:900px){.card-grid{grid-template-columns:repeat(2,1fr)}.comics-band{grid-template-columns:1fr}}
+
+@media (max-width:640px){.card-slot .tag,.ctag,.card-grid .tag,.cg-tag{max-width:96%!important;white-space:normal!important;text-align:center!important;line-height:1.15!important;font-size:9px!important;padding:4px 8px!important;letter-spacing:.06em!important;}}
