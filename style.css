@@ -266,3 +266,34 @@ footer p{color:#9d907a;font-size:13px;max-width:760px}
   .lead{font-size:16.5px}
   .road-banner{justify-content:center;text-align:center}
 }
+
+/* v2: 9-card 2027 rarity ladder */
+.card-grid{grid-template-columns:repeat(3,1fr);max-width:1020px;margin-left:auto;margin-right:auto;gap:34px 26px}
+.tcard .foilsheen{position:absolute;inset:0;border-radius:16px;pointer-events:none;opacity:0;transition:opacity .25s}
+.tcard.fx-holo .foilsheen{opacity:.55;mix-blend-mode:color-dodge;background:linear-gradient(115deg,rgba(255,80,130,.0) 0%,rgba(255,80,130,.55) calc(var(--gx,50%) - 30%),rgba(255,210,80,.55) calc(var(--gx,50%) - 15%),rgba(110,255,140,.55) var(--gx,50%),rgba(80,210,255,.55) calc(var(--gx,50%) + 15%),rgba(190,110,255,.55) calc(var(--gx,50%) + 30%),rgba(255,80,200,0) 100%);background-size:100% 100%}
+.tcard.fx-holo:hover .foilsheen,.tcard.fx-holo.tilting .foilsheen{opacity:.85}
+.tcard.fx-gold24 .foilsheen{opacity:.35;mix-blend-mode:screen;background:radial-gradient(circle at var(--gx,30%) var(--gy,20%),rgba(255,236,170,.9),rgba(255,236,170,0) 45%)}
+.tcard.fx-vegvisir .foilsheen{opacity:.3;mix-blend-mode:screen;background:radial-gradient(circle at var(--gx,50%) var(--gy,35%),rgba(120,245,255,.85),rgba(120,245,255,0) 42%)}
+.tcard.fx-gamealt .foilsheen{opacity:.25;mix-blend-mode:screen;background:radial-gradient(circle at var(--gx,50%) var(--gy,40%),rgba(127,245,216,.8),rgba(127,245,216,0) 42%)}
+.tcard.fx-gold24{box-shadow:0 0 0 2px rgba(255,214,110,.75),0 0 34px rgba(255,200,90,.45),0 18px 36px rgba(0,0,0,.55)}
+.tcard.fx-vegvisir{box-shadow:0 0 0 2px rgba(92,240,255,.75),0 0 34px rgba(92,240,255,.4),0 18px 36px rgba(0,0,0,.55)}
+.tcard.fx-gamealt{box-shadow:0 0 0 2px rgba(127,245,216,.7),0 0 30px rgba(127,245,216,.35),0 18px 36px rgba(0,0,0,.55)}
+.tcard.fx-holo{box-shadow:0 0 0 2px rgba(200,235,255,.7),0 0 28px rgba(190,140,255,.35),0 18px 36px rgba(0,0,0,.55)}
+/* v2: real 2.5 x 3.5 code insert card */
+.code-insert{margin:0;display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 18px}
+.code-insert .ci-card{position:relative;width:100%;max-width:290px;aspect-ratio:2.5/3.5;border-radius:16px;transform:perspective(900px) rotateY(-8deg) rotateX(4deg);box-shadow:0 26px 50px rgba(0,0,0,.7),0 0 0 1px rgba(226,176,79,.5);transition:transform .35s ease}
+.code-insert .ci-card:hover{transform:perspective(900px) rotateY(0) rotateX(0)}
+.code-insert .ci-card img{display:block;width:100%;height:100%;border-radius:16px}
+.code-insert .ci-sheen{position:absolute;inset:0;border-radius:16px;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(120deg,rgba(255,255,255,0) 30%,rgba(255,240,200,.35) 45%,rgba(255,255,255,0) 58%)}
+.code-insert figcaption{text-align:center}
+.code-insert figcaption small{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:.16em;color:var(--gold);font-size:13px;margin-bottom:4px}
+.code-insert figcaption b{display:block;font-family:'Cinzel',serif;font-size:22px;color:var(--gold2);margin-bottom:6px}
+.code-insert figcaption span{color:var(--mut);font-size:14px}
+/* v2: Valheim Comics band */
+.comics-band{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center;margin-top:34px;padding:24px;border-radius:18px;background:linear-gradient(160deg,rgba(60,24,10,.9),rgba(16,10,6,.92));border:1px solid rgba(226,176,79,.45)}
+.cb-pages{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cb-pages img{width:100%;height:auto;border-radius:6px;box-shadow:0 12px 26px rgba(0,0,0,.6);border:2px solid #120b06}
+.cb-copy small{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;letter-spacing:.16em;color:var(--gold);font-size:13px;margin-bottom:6px}
+.cb-copy h3{font-size:26px;color:var(--gold2);margin-bottom:10px}
+.cb-copy p{color:var(--mut);font-size:15.5px}
+@media (max-width:900px){.card-grid{grid-template-columns:repeat(2,1fr)}.comics-band{grid-template-columns:1fr}}

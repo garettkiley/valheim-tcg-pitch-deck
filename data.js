@@ -6,40 +6,40 @@ window.VALHEIM_DATA = {
   "set_code": "TOF",
   "base_cards": 120,
   "rarity_breakdown": "48 Common · 36 Uncommon · 24 Rare · 12 Mythic",
-  "collector_tiers": 6,
+  "collector_tiers": 4,
   "match_length": "15 to 20 min",
   "deck_size": "50-card Main Deck + 1 Viking Avatar"
  },
  "ladder": [
   {
    "tier": "Tier 01",
-   "name": "Normal",
-   "note": "Framed base printing with carved birch-and-iron Norse border."
+   "name": "Standard",
+   "note": "Clean standardized print-ready frame with carved birch-and-iron Norse border."
   },
   {
    "tier": "Tier 02",
-   "name": "Holo Foil",
-   "note": "Full-surface Nordic rainbow foil sheen, 1 guaranteed per booster pack."
+   "name": "Rainbow Holo Foil",
+   "note": "Prismatic rainbow foil with refraction lines and diagonal spectral sparkle, 1 guaranteed per booster pack."
   },
   {
    "tier": "Tier 03",
    "name": "Borderless Full Art",
-   "note": "Full-bleed painterly Viking illustration with floating metallic stat badges."
+   "note": "Edge-to-edge official art with floating badges and a dark glass rules panel."
   },
   {
-   "tier": "Tier 04",
-   "name": "Vegvisir Runestone Chase",
-   "note": "Carved stone frame with glowing red-and-cyan Vegvisir runic foil inlays."
+   "tier": "Tier 04 Chase",
+   "name": "24K Gold Serialized",
+   "note": "Full art gleaming 24K gold foil with an embossed 001/100 serial, numbered to 100."
   },
   {
-   "tier": "Tier 05",
-   "name": "Saga Woodcut Variant",
-   "note": "High-contrast Nordic woodblock ink art on parchment-textured collector stock."
+   "tier": "Tier 04 Chase",
+   "name": "Vegvisir Runestone Etched",
+   "note": "Full art carved runestone with a glowing Vegvisir compass and silver and cyan foil."
   },
   {
-   "tier": "Tier 06",
-   "name": "Serialized /100 Odin's Gold",
-   "note": "Individually numbered 001/100 to 100/100 gilded gold-foil chase cards."
+   "tier": "Tier 04 Chase",
+   "name": "Video Game Alt Art",
+   "note": "Full art official in-game Valheim capture with an in-game alt art frame."
   }
  ],
  "phases": [
@@ -138,93 +138,10 @@ window.VALHEIM_DATA = {
  ],
  "cards": [
   {
-   "slug": "vanguard",
-   "name": "Viking: Bronze Vanguard",
-   "tier": "Tier 03 · Borderless Full Art",
-   "role": "Meadows · Viking Avatar",
-   "rarity": "Mythic · TOF 001/120",
-   "cost": "Viking Avatar",
-   "left": "2 Comfort",
-   "right": "20 HP",
-   "biome": "Meadows",
-   "trigTitle": "Forge Mastery & Shieldwall",
-   "text": "Passive: Your first Forge play each turn costs 1 less Stamina. Active (2 Stamina, Exhaust): Give a friendly unit +0/+2 until end of turn.",
-   "lore": "Starter Viking Avatar anchoring Meadows & Forge midrange decks, built around Bronze Atgeir and Banded Shield."
-  },
-  {
-   "slug": "eikthyr",
-   "name": "Eikthyr",
-   "tier": "Tier 04 · Vegvisir Runestone Chase",
-   "role": "Meadows · Forsaken Boss",
-   "rarity": "Mythic · TOF 109/120",
-   "cost": "5 Stamina",
-   "left": "5 PWR",
-   "right": "8 HP",
-   "biome": "Meadows",
-   "trigTitle": "Hooves of Thunder & Forsaken Power",
-   "text": "Hooves of Thunder: Attack: Deal 2 lightning damage to 1 defending unit. Forsaken Power: Hanging Eikthyr's Trophy on the Sacrificial Stones reduces your first Raid attack cost each turn by 1 Stamina.",
-   "lore": "Valheim's iconic first Forsaken Boss rendered in a glowing Vegvisir Runestone Chase frame."
-  },
-  {
-   "slug": "the-elder",
-   "name": "The Elder",
-   "tier": "Tier 05 · Saga Woodcut Variant",
-   "role": "Black Forest · Forsaken Boss",
-   "rarity": "Mythic · TOF 110/120",
-   "cost": "6 Stamina",
-   "left": "6 PWR",
-   "right": "10 HP",
-   "biome": "Black Forest",
-   "trigTitle": "King-in-the-Wood & Forsaken Power",
-   "text": "Entry: Summon two 2/1 Root tokens. Forsaken Power: Hanging The Elder's Trophy on the Sacrificial Stones grants +1 Comfort and restores 1 HP each Dawn.",
-   "lore": "Towering Black Forest guardian rendered in stark Nordic woodcut ink with gold leaf accents."
-  },
-  {
-   "slug": "bonemass",
-   "name": "Bonemass",
-   "tier": "Tier 03 · Borderless Full Art",
-   "role": "Swamp · Forsaken Boss",
-   "rarity": "Mythic · TOF 111/120",
-   "cost": "6 Stamina",
-   "left": "5 PWR",
-   "right": "12 HP",
-   "biome": "Swamp",
-   "trigTitle": "Living Ossuary",
-   "text": "Living Ossuary: Reduces incoming non-blunt weapon damage by 1. Forsaken Power: Hanging Bonemass's Trophy reduces all physical combat damage to your Viking by 1 each turn.",
-   "lore": "Swamp Forsaken Boss. In the launch set design, blunt weapons like Frostner deal bonus damage to Swamp bosses such as Bonemass."
-  },
-  {
-   "slug": "moder",
-   "name": "Moder",
-   "tier": "Tier 06 · Serialized /100 Odin's Gold",
-   "role": "Mountain · Forsaken Boss",
-   "rarity": "Serialized 001/100 · TOF 112/120",
-   "cost": "7 Stamina",
-   "left": "7 PWR",
-   "right": "10 HP",
-   "biome": "Mountain",
-   "trigTitle": "Frost Breath & Tailwind Forsaken Power",
-   "text": "Sail (Flight). Frost Breath: Attack: Exhaust 1 opposing blocker and deal 2 frost damage. Forsaken Power: Permanent tailwind, all friendly units gain Sail during your Raid Step.",
-   "lore": "Gilded serialized chase of the Mountain dragon boss, individually numbered out of 100."
-  },
-  {
-   "slug": "longship",
-   "name": "Longship",
-   "tier": "Tier 02 · Holo Foil",
-   "role": "Swamp · Structure: Ship",
-   "rarity": "Mythic · TOF 059/120",
-   "cost": "5 Stamina",
-   "left": "2 Comfort",
-   "right": "SHIP Type",
-   "biome": "Swamp",
-   "trigTitle": "Comfort 2. All your units gain Sail and +1 PWR while attacking across the Ocean.",
-   "text": "Comfort 2. All your units gain Sail and +1 PWR while attacking across the Ocean.",
-   "lore": "Mythic ship Structure that powers the Black Forest & Fjord Sail plan. Art: official Iron Gate illustration."
-  },
-  {
    "slug": "troll",
    "name": "Troll",
-   "tier": "Tier 01 · Normal",
+   "tier": "Tier 01 · Standard",
+   "fx": "normal",
    "role": "Black Forest · Creature",
    "rarity": "Rare · TOF 044/120",
    "cost": "4 Stamina",
@@ -233,12 +150,13 @@ window.VALHEIM_DATA = {
    "biome": "Black Forest",
    "trigTitle": "Log Smash",
    "text": "Log Smash: Deals +2 bonus damage when attacking an opposing Structure.",
-   "lore": "Black Forest heavy hitter built to punish opposing Structures. Art: official Iron Gate screenshot."
+   "lore": "Black Forest heavy hitter built to punish opposing Structures. Art: Official Iron Gate screenshot (valheim-shot-troll.jpg)."
   },
   {
    "slug": "queens-jam",
    "name": "Queens Jam",
-   "tier": "Tier 01 · Normal",
+   "tier": "Tier 01 · Standard",
+   "fx": "normal",
    "role": "Meadows · Food",
    "rarity": "Common · TOF 094/120",
    "cost": "1 Stamina",
@@ -247,7 +165,112 @@ window.VALHEIM_DATA = {
    "biome": "Meadows",
    "trigTitle": "Feast",
    "text": "Feast: Slot into 1 of your 3 Food Bar spaces. Your Viking gains +2 max Health and +1 bonus Stamina every Dawn.",
-   "lore": "Beloved early-game Valheim food translating survival cooking directly into zero-mana-screw Stamina. Art: official Iron Gate illustration."
+   "lore": "Beloved early-game Valheim food translating survival cooking directly into steady Stamina. Art: Official Iron Gate illustration (valheim-art-feast.jpg)."
+  },
+  {
+   "slug": "vanguard",
+   "name": "Viking: Bronze Vanguard",
+   "tier": "Tier 02 · Rainbow Holo Foil",
+   "fx": "holo",
+   "role": "Meadows · Viking Avatar",
+   "rarity": "Mythic · TOF 001/120",
+   "cost": "Viking Avatar",
+   "left": "2 Comfort",
+   "right": "20 HP",
+   "biome": "Meadows",
+   "trigTitle": "Forge Mastery & Shieldwall",
+   "text": "Passive: Your first Forge play each turn costs 1 less Stamina. Active (2 Stamina, Exhaust): Give a friendly unit +0/+2 until end of turn.",
+   "lore": "Starter Viking Avatar anchoring Meadows & Forge decks, shown with the warband from the official Valheim Comics in a full prismatic rainbow holo foil. Art: Official Valheim Comics, page 1 warband panel (vhcomic1.png)."
+  },
+  {
+   "slug": "longship",
+   "name": "Longship",
+   "tier": "Tier 02 · Rainbow Holo Foil",
+   "fx": "holo",
+   "role": "Swamp · Structure: Ship",
+   "rarity": "Mythic · TOF 059/120",
+   "cost": "5 Stamina",
+   "left": "2 Comfort",
+   "right": "SHIP Type",
+   "biome": "Swamp",
+   "trigTitle": "Ocean Raider",
+   "text": "Comfort 2. All your units gain Sail and +1 PWR while attacking across the Ocean.",
+   "lore": "Mythic ship Structure that powers the Black Forest & Fjord Sail plan, finished in rainbow holo foil. Art: Official Iron Gate press-kit illustration (valheim-art-longship-ocean.jpg)."
+  },
+  {
+   "slug": "berserker-fury",
+   "name": "Berserker Fury",
+   "tier": "Tier 03 · Borderless Full Art",
+   "fx": "fullart",
+   "role": "Ashlands · Action: Battle Cry",
+   "rarity": "Rare · TOF 087/120",
+   "cost": "3 Stamina",
+   "left": "+3 PWR",
+   "right": "1 Turn",
+   "biome": "Ashlands",
+   "trigTitle": "Battle Cry",
+   "text": "Battle Cry: Your Viking gains +3 PWR and cannot be Staggered until end of turn. If a Forsaken Trophy hangs on your Sacrificial Stones, draw 1 card.",
+   "lore": "Comic-native Action drawn from Grom's last battle in the official Valheim Comics, printed edge to edge with floating badges. Art: Official Valheim Comics, page 2 berserker panel (vhcomic2.png)."
+  },
+  {
+   "slug": "bjorn",
+   "name": "Bjorn",
+   "tier": "Tier 03 · Borderless Full Art",
+   "fx": "fullart",
+   "role": "Black Forest · Creature",
+   "rarity": "Rare · TOF 041/120",
+   "cost": "4 Stamina",
+   "left": "5 PWR",
+   "right": "7 HP",
+   "biome": "Black Forest",
+   "trigTitle": "Mauling Charge",
+   "text": "Mauling Charge: Attack: Stagger 1 defending unit. Hibernate: At Dusk, if Bjorn did not attack this turn, restore 2 HP.",
+   "lore": "Black Forest bear brawler printed as a borderless full art with a dark glass rules panel. Art: Official Iron Gate illustration (valheim-art-bear.jpg)."
+  },
+  {
+   "slug": "grom",
+   "name": "Grom, Son of Hask",
+   "tier": "Tier 04 · 24K Gold Serialized Chase",
+   "fx": "gold24",
+   "role": "Ashlands · Viking Avatar",
+   "rarity": "Serialized 001/100 · TOF 120/120",
+   "cost": "Viking Avatar",
+   "left": "3 Comfort",
+   "right": "22 HP",
+   "biome": "Ashlands",
+   "trigTitle": "Promised Valhalla",
+   "text": "Promised Valhalla: While 2 or more Forsaken Trophies hang on your Sacrificial Stones, your Raid attacks cost 1 less Stamina. Active (3 Stamina, Exhaust): Ready 1 friendly unit.",
+   "lore": "Flagship chase: the Valheim Comics hero as a full art 24K gold foil card, individually numbered 001/100 to 100/100. Art: Official Valheim Comics key art (valheim.com/comicbook hero)."
+  },
+  {
+   "slug": "sacrificial-stones",
+   "name": "The Sacrificial Stones",
+   "tier": "Tier 04 · Vegvisir Runestone Chase",
+   "fx": "vegvisir",
+   "role": "Meadows · Structure: Altar",
+   "rarity": "Mythic · TOF 100/120",
+   "cost": "3 Stamina",
+   "left": "1 Comfort",
+   "right": "3 Trophies",
+   "biome": "Meadows",
+   "trigTitle": "Trophy Win Condition",
+   "text": "Hang defeated Forsaken Trophies here. Each hung Trophy unlocks its Forsaken Power. When 3 Trophies hang on The Sacrificial Stones, you win the game.",
+   "lore": "Signature Valheim chase: the win condition itself, etched in carved runestone with a glowing Vegvisir compass and silver and cyan foil. Art: Official Valheim Comics, page 3 lightning monolith panel (vhcomic3.png)."
+  },
+  {
+   "slug": "stone-golem",
+   "name": "Stone Golem",
+   "tier": "Tier 04 · Video Game Alt Art Chase",
+   "fx": "gamealt",
+   "role": "Mountain · Creature",
+   "rarity": "Mythic · TOF 067/120",
+   "cost": "5 Stamina",
+   "left": "6 PWR",
+   "right": "9 HP",
+   "biome": "Mountain",
+   "trigTitle": "Avalanche Fists",
+   "text": "Avalanche Fists: Attack: Deal 1 damage to each defending unit. Stoneform: Piercing weapons deal no damage to Stone Golem.",
+   "lore": "Video Game Alt Art chase: an official in-game Valheim capture framed as a full art card for players who know the Mountain by heart. Art: Official Valheim Steam store screenshot (steam_07.jpg, in-game capture)."
   }
  ]
 };

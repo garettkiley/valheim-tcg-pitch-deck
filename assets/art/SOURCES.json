@@ -1,0 +1,78 @@
+{
+ "vanguard-comic.jpg": {
+  "source": "assets/official/comics/vhcomic1.png",
+  "crop": [
+   215,
+   43,
+   637,
+   422
+  ],
+  "note": "Valheim Comics page 1, warband lineup panel (valheim.com/comicbook)"
+ },
+ "berserker-comic.jpg": {
+  "source": "assets/official/comics/vhcomic2.png",
+  "crop": [
+   215,
+   160,
+   727,
+   843
+  ],
+  "note": "Valheim Comics page 2, Grom berserker close-up panel; lettering caption removed"
+ },
+ "sacrificial-stones-comic.jpg": {
+  "source": "assets/official/comics/vhcomic3.png",
+  "crop": [
+   118,
+   0,
+   510,
+   522
+  ],
+  "note": "Valheim Comics page 3, lightning monolith fortress panel"
+ },
+ "grom-gold-comic.jpg": {
+  "source": "assets/official/comics/comicbook-hero.png",
+  "crop": [
+   875,
+   0,
+   1685,
+   1080
+  ],
+  "note": "Valheim Comics key art (valheim.com/comicbook hero, valheim-web05-edit-notext.png)"
+ },
+ "bjorn.jpg": {
+  "source": "assets/official/valheim-art-bear.jpg",
+  "crop": [
+   534,
+   0,
+   1530,
+   1328
+  ],
+  "note": "Iron Gate press-kit illustration (bjornen-fardig1)"
+ },
+ "stone-golem-game.jpg": {
+  "source": "_src/steam/steam_07.jpg",
+  "crop": [
+   300,
+   0,
+   1110,
+   1080
+  ],
+  "note": "Official Valheim Steam store screenshot 07 (in-game capture)"
+ },
+ "troll.jpg": {
+  "source": "assets/official/valheim-shot-troll.jpg (from _src/web_2-troll.png)",
+  "note": "existing official crop"
+ },
+ "queens-jam.jpg": {
+  "source": "assets/official/valheim-art-feast.jpg (from _src/web_festen-fardig3.jpg)",
+  "note": "existing official crop"
+ },
+ "longship.jpg": {
+  "source": "assets/official/valheim-art-longship-ocean.jpg (press kit ValheimArt2.png)",
+  "note": "existing official crop"
+ },
+ "../tex-oak.jpg": {
+  "source": "assets/official/valheim-art-training.jpg",
+  "note": "blurred, darkened background texture"
+ }
+}

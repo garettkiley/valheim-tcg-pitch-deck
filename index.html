@@ -7,7 +7,9 @@
 <meta name="theme-color" content="#120c07">
 <link rel="icon" href="assets/rag/royal-authority-logo.png">
 <title>Valheim: The Trading Card Game | Licensing Proposal for Iron Gate Studio</title>
-<script>document.documentElement.classList.add('js');</script>
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<script>document.documentElement.classList.add('js');try{if(!localStorage.getItem('coc_email'))document.documentElement.classList.add('coc-locked')}catch(e){document.documentElement.classList.add('coc-locked')}</script>
 <link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
@@ -54,15 +56,15 @@
     </div>
     <div class="hero-stats rv" style="--d:5">
       <div><b>120</b><span>Launch set cards</span></div>
-      <div><b>6</b><span>Collector tiers</span></div>
+      <div><b>4</b><span>Rarity tiers</span></div>
       <div><b>15 to 20</b><span>Minute matches</span></div>
       <div><b>2</b><span>Ways to win</span></div>
     </div>
   </div>
   <div class="hero-fan" aria-hidden="true">
-    <img src="assets/cards/web/eikthyr.webp" alt="" class="f1">
-    <img src="assets/cards/web/moder.webp" alt="" class="f2">
-    <img src="assets/cards/web/vanguard.webp" alt="" class="f3">
+    <img src="assets/cards/web/sacrificial-stones.webp" alt="" class="f1">
+    <img src="assets/cards/web/vanguard.webp" alt="" class="f2">
+    <img src="assets/cards/web/grom.webp" alt="" class="f3">
   </div>
 </section>
 
@@ -81,6 +83,10 @@
       <div class="pillar rv"><h3>No TCG in market</h3><p>Valheim has no trading card game today, leaving a clean, open category for an official licensed line.</p></div>
       <div class="pillar rv" style="--d:1"><h3>Progression is the hook</h3><p>Biome by biome advancement maps naturally to set releases, starter decks, and organized play seasons.</p></div>
       <div class="pillar rv" style="--d:2"><h3>Co-op community</h3><p>Valheim clans already play together every week. Game stores give them a tabletop home.</p></div>
+    </div>
+    <div class="comics-band rv">
+      <div class="cb-pages"><img src="assets/official/comics/web/vhcomic1.webp" alt="Official Valheim Comics page 1" loading="lazy" width="480" height="730"><img src="assets/official/comics/web/vhcomic2.webp" alt="Official Valheim Comics page 2" loading="lazy" width="480" height="728"><img src="assets/official/comics/web/vhcomic3.webp" alt="Official Valheim Comics page 3" loading="lazy" width="480" height="728"></div>
+      <div class="cb-copy"><small>CROSS-MEDIA ART PILLAR</small><h3>Valheim Comics, ready for the card table</h3><p>Iron Gate's official Valheim Comics line arrives in 2027. Its bold inked warband, berserker battles, and lightning-struck monoliths translate effortlessly to trading cards, so every sample card and package in this proposal leads with official comic art alongside Iron Gate's press-kit illustrations and in-game captures.</p></div>
     </div>
   </div>
 </section>
@@ -110,12 +116,12 @@
 <section class="s s-swamp" id="cards">
   <div class="wrap">
     <div class="k rv"><span class="marker">3</span>Print-Ready Sample Cards</div>
-    <h2 class="rv" style="--d:1">Forsaken bosses, Vikings,<br><span class="y">ships, and feasts.</span></h2>
+    <h2 class="rv" style="--d:1">Official Valheim art,<br><span class="y">a true 2027 rarity ladder.</span></h2>
     <div class="tape"></div>
-    <p class="lead rv">Eight sample cards on one standardized frame: cost hex, biome pill, level title plate, biome gradient capsule, rules box, and matching power and health badges. Tap any card to inspect it, and move across a card to see the foil catch the light.</p>
+    <p class="lead rv">Nine sample cards built 100% from official Iron Gate art, led by the official Valheim Comics. Every card shares one standardized layout: cost hex, biome pill, title plate, type capsule, rules box, and matching stat badges. The ladder climbs from Standard to Rainbow Holo Foil, Borderless Full Art, and three flagship chases: 24K Gold Serialized, Vegvisir Runestone Etched, and Video Game Alt Art. Tap any card to inspect it, and move across a foil to see it catch the light.</p>
     <div class="card-grid" id="card-grid"></div>
     <div class="card-inspector rv" id="card-inspector">
-      <div class="ci-art"><img id="ci-img" src="assets/cards/eikthyr.jpg" alt="Eikthyr card" loading="lazy"></div>
+      <div class="ci-art"><img id="ci-img" src="assets/cards/grom.jpg" alt="Grom, Son of Hask card" loading="lazy"></div>
       <div class="ci-body">
         <div class="ci-badges"><span class="ci-badge" id="ci-tier"></span><span class="ci-badge sub" id="ci-rarity"></span></div>
         <h3 id="ci-name"></h3>
@@ -125,7 +131,7 @@
         <div class="ci-block lore"><small>Design Note</small><p id="ci-lore"></p></div>
       </div>
     </div>
-    <div class="k rv" style="margin-top:50px">Six-Tier Collector Rarity Ladder</div>
+    <div class="k rv" style="margin-top:50px">Four-Tier 2027 Collector Rarity Ladder</div>
     <div class="ladder" id="ladder"></div>
     <p class="note rv">Rare collector treatments, foil, alt-art, and serialized chase cards bring pack-opening excitement to every booster.</p>
   </div>
@@ -192,11 +198,10 @@
     <div class="tape"></div>
     <p class="lead rv">Crack the pack and redeem a single-use cosmetic voucher. Every sealed Valheim TCG product can connect tabletop battles to the game on PC and console, with 100% cosmetic rewards and nothing pay-to-win, subject to Iron Gate approval.</p>
     <div class="syn">
-      <div class="voucher rv">
-        <small>INSERT CARD</small><h3>Odin's Trophy Voucher</h3>
-        <div class="code">VAL-0000 &middot; SAMPLE ONLY</div>
-        <p>Steam or console DLC key, or a lightweight web redemption. 100% cosmetic and subject to Iron Gate approval.</p>
-      </div>
+      <figure class="code-insert rv">
+        <div class="ci-card"><img src="assets/cards/web/valheim-code-insert.webp" alt="Valheim TCG Odin's Trophy Voucher digital code insert card with Steam redemption code and QR code" loading="lazy" width="600" height="840"><span class="ci-sheen"></span></div>
+        <figcaption><small>2.5 x 3.5 INSERT CARD</small><b>Odin's Trophy Voucher</b><span>A real trading card in every sealed product: printed Steam code strip and QR code, 100% cosmetic, subject to Iron Gate approval. Sample code shown.</span></figcaption>
+      </figure>
       <div class="unl-grid">
         <div class="unl rv"><b>Booster Pack Heraldry</b><p>Each sealed booster can include a code for a Viking shield emblem, cape trim, or mead hall banner.</p></div>
         <div class="unl rv" style="--d:1"><b>Starter Deck Figurehead</b><p>A biome-themed longship figurehead or trophy mount tied to that deck's realm.</p></div>
@@ -224,8 +229,8 @@
     <div class="ks-grid">
       <div class="ks-card hl rv"><div class="ks-badge">OUTLIER &middot; VIDEO GAME IP UPSIDE</div><div class="ks-num">$26.95M</div><div class="ks-title">The Official Cyberpunk TCG</div><div class="ks-sub">47,676 Backers &middot; April 2026</div><p>Category outlier showing the ceiling of a beloved video game IP trading card game on Kickstarter.</p></div>
       <div class="ks-card rv" style="--d:1"><div class="ks-num">$3.6M+</div><div class="ks-title">Sorcery: Contested Realm</div><div class="ks-sub">NZ$5.78M &middot; 6,456 Backers</div><p>Original fantasy TCG launched on Kickstarter and expanded into worldwide local game stores.</p></div>
-      <div class="ks-card rv" style="--d:2"><div class="ks-num">$1.47M</div><div class="ks-title">Elestrals TCG</div><div class="ks-sub">7,530 Backers &middot; Active Retail Line</div><p>Creator-led original TCG that moved from Kickstarter into ongoing retail sets and organized play.</p></div>
-      <div class="ks-card team rv" style="--d:3"><div class="ks-num">6</div><div class="ks-title">Rising Empire Studios</div><div class="ks-sub">Successful Kickstarters &middot; 11 Sets Since 2023</div><p>Our team's own original TCG track record, from crowdfunding through hobby retail on 5 continents.</p></div>
+      <div class="ks-card rv" style="--d:2"><div class="ks-num">$1.47M</div><div class="ks-title">Elestrals TCG</div><div class="ks-sub">7,530 Backers &middot; Original Campaign</div><p>Creator-led original TCG that moved from Kickstarter into ongoing retail sets and organized play.</p></div>
+      <div class="ks-card rv" style="--d:3"><div class="ks-num">$12.97M</div><div class="ks-title">Frosthaven</div><div class="ks-sub">83,193 Backers &middot; April 2020</div><p>Tabletop sequel to Gloomhaven that proved how far a beloved fantasy world can scale on Kickstarter.</p></div>
     </div>
   </div>
 </section>
@@ -280,7 +285,7 @@
         <ul class="tr-list">
           <li><b>Creator of Alpha Clash.</b> Founder of Rising Empire Studios' original hero-based TCG and CEO of Rising Empire Studios.</li>
           <li><b>Game Design &amp; Set Architecture.</b> Leads core TCG engine design, set mechanics, rarity curves, and collector chase architecture across Royal Authority Games' original and licensed slate.</li>
-          <li><b>Global Retail Track Record.</b> 6 successful Kickstarter campaigns, 11 sets released since 2023, and local game stores across 5 continents.</li>
+          <li><b>Global Retail Track Record.</b> 11 sets released since 2023 and local game stores across 5 continents.</li>
         </ul>
       </div>
     </div>
@@ -341,7 +346,175 @@
   <p>&copy; 2026 Royal Authority Games LLC &middot; Concept licensing proposal prepared for Iron Gate Studio &amp; Coffee Stain Publishing. Valheim and all related marks and art belong to Iron Gate AB.</p>
 </footer>
 
-<script src="data.js?v=1"></script>
-<script src="main.js?v=1"></script>
+<style id="coc-gate-css">
+.coc-locked body,.coc-locked{overflow:hidden!important}
+html.coc-locked body>section,html.coc-locked body>footer,html.coc-locked body>header,html.coc-locked body>nav{filter:blur(9px);transition:filter .35s ease}
+#coc-gate{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(10,7,4,.68);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+#coc-gate[hidden]{display:none}
+#coc-gate .coc-card{position:relative;width:100%;max-width:440px;background:linear-gradient(160deg,#2a1d12 0%,#140d07 55%,#24180e 100%);color:#fff1cf;border-radius:18px;padding:30px 32px 26px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 3px #d9a441,0 0 0 6px #3a240c;overflow:hidden;font-family:'Inter',system-ui,sans-serif}
+#coc-gate .coc-card:before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,#78a23f,#2f7259,#e2b04f,#5cf0ff,#c4502a)}
+#coc-gate .coc-logo{display:block;width:250px;max-width:80%;height:auto;margin:6px auto 4px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.9))}
+#coc-gate .coc-eyebrow{margin:0;text-align:center;font:800 12px 'Barlow Condensed',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#e2b04f}
+#coc-gate h2.coc-title{display:block;margin:6px 0 4px;text-align:center;font:900 28px/1.05 'Cinzel',serif;letter-spacing:.04em;color:#fff1cf;text-transform:uppercase;text-shadow:0 3px 0 rgba(0,0,0,.6)}
+#coc-gate h2.coc-title i{display:block;font:800 13px 'Barlow Condensed',sans-serif;font-style:normal;color:#e2b04f;letter-spacing:.18em;margin-top:10px}
+#coc-gate .coc-sub{margin:8px 0 18px;text-align:center;font:400 14px/1.45 'Inter',sans-serif;color:#d8c7a4}
+#coc-gate label.coc-field{display:block;margin:0 0 12px}
+#coc-gate label.coc-field span{display:block;margin:0 0 6px;font:800 12px 'Barlow Condensed',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#e2b04f}
+#coc-gate input[type=email]{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:10px;border:2px solid #b8862f;background:#fbf3df;color:#1a0f05;font:600 16px 'Inter',sans-serif;outline:none}
+#coc-gate input[type=email]:focus{border-color:#ffd98a;box-shadow:0 0 0 3px rgba(226,176,79,.35)}
+#coc-gate label.coc-consent{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font:400 12.5px/1.45 'Inter',sans-serif;color:#d8c7a4;cursor:pointer}
+#coc-gate label.coc-consent input{margin:2px 0 0;width:17px;height:17px;accent-color:#e2b04f;flex:none}
+#coc-gate .coc-err{min-height:18px;margin:0 0 10px;font:600 13px 'Inter',sans-serif;color:#ffb3a0}
+#coc-gate button.coc-btn{width:100%;padding:13px 16px;border:0;border-radius:10px;background:linear-gradient(180deg,#ffd98a,#d39a37);color:#1a0f05;font:900 17px 'Cinzel',serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;box-shadow:0 5px 0 #8a5a14}
+#coc-gate button.coc-btn:hover{filter:brightness(1.05)}
+#coc-gate .coc-foot{margin:14px 0 0;text-align:center;font:800 11px 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b9a57e}
+@media (max-width:480px){#coc-gate .coc-card{padding:26px 20px 22px}#coc-gate h2.coc-title{font-size:24px}#coc-gate .coc-logo{width:210px}}
+</style>
+<div id="coc-gate" role="dialog" aria-modal="true" aria-labelledby="coc-gate-title" hidden>
+  <div class="coc-card">
+    <img class="coc-logo" src="assets/official/logo-valheim.png" alt="Valheim">
+    <h2 class="coc-title" id="coc-gate-title"><i>Trading Card Game Proposal</i></h2>
+    <p class="coc-sub">Enter your email to read the proposal.</p>
+    <form id="coc-gate-form" novalidate>
+      <label class="coc-field"><span>Email address</span><input type="email" name="email" inputmode="email" autocomplete="email" maxlength="254" required></label>
+      <label class="coc-consent"><input type="checkbox" name="consent" required><span>I agree that my email address and reading activity on this proposal may be recorded, so Royal Authority Games can follow up.</span></label>
+      <p class="coc-err" role="alert" aria-live="polite"></p>
+      <button class="coc-btn" type="submit">Agree and enter</button>
+    </form>
+    <p class="coc-foot">Royal Authority Games &middot; Confidential</p>
+  </div>
+</div>
+<script id="coc-track-js">
+(function(){
+  /* Email entry gate + invisible visit tracking: entered email and time, open time, active time on page, link tag (?r=), device. */
+  try{
+  var TOPIC='rag-valheim-tcg-pitch-v2', PK='MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp7CqXQgK0KzijUB+VbOg4s+s/MGjIx6NypL5oNx+0JWY7E+vc/ep9T/C8FcP3qrDNghBI95AEsP8PptbMHTW9B3fJK5U5EyKrPPq707zL6SOt5/MfzxGldFolVGRgPUUVlUnRG7t0GK70rGD+vI1cpqw2pkb6r0/2l5h56hgD8AxIcWaT0lRLzligBTWUY1INRwOBSnk90TlV1G2WlB6ksByzzcX0VIo/FjumkuB6qvUNK+J8kMjRi0ywMKN43nsYv2b3qgGD/gRNTcUFnYA4EJnMHf6P/p1tT7aAEPsjD3jZEyd+qOxxJOmkc7xIiGaEpkHP9d1fOnZAzgNyd6BrwIDAQAB';
+  var ENDPOINT='https://ntfy.adminforge.de/'+TOPIC, HEARTBEAT_MS=30000;
+  var KEY_EMAIL='coc_email', KEY_EMAIL_AT='coc_email_at', KEY_BROWSER='coc_browser';
+  var root=document.documentElement, gate=document.getElementById('coc-gate');
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  function uuid(){try{return crypto.randomUUID();}catch(e){return 'v'+Date.now().toString(36)+Math.random().toString(36).slice(2,10);}}
+  function b64(buf){var s='',b=new Uint8Array(buf);for(var i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return btoa(s);}
+  function valid(e){return /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[A-Za-z]{2,}$/.test(e);}
+  var email=ls(KEY_EMAIL)||'', emailAt=ls(KEY_EMAIL_AT)||'', returning=!!email, enteredNow=false;
+  if(email&&!valid(email)){email='';returning=false;}
+  var browser=ls(KEY_BROWSER)||'';
+  if(!browser){browser=uuid();ls(KEY_BROWSER,browser);}
+  var tag='';
+  try{var q=new URLSearchParams(location.search);tag=(q.get('r')||'').trim().slice(0,40).replace(/[^A-Za-z0-9_.\-]/g,'');}catch(e){}
+  if(!tag){try{tag=(sessionStorage.getItem('coc_tag')||'');}catch(e){}}
+  else{try{sessionStorage.setItem('coc_tag',tag);}catch(e){}}
+  var pageOpenedAt=new Date().toISOString();
+  var vid=uuid(), openedAt=null, openedMs=0;
+  var locked=true, totalActive=0, lastTick=0, sections=[], spent={}, inView=new Set(), lastSentActive=-1, sealed=null, maxScroll=0;
+  var LABELS={top:'Hero / cover',opportunity:'The opportunity',engine:'The proposal',cards:'Cards',gameplay:'Gameplay',products:'Products',synergy:'Physical + digital',gtm:'Go-to-market',roadmap:'Roadmap',team:'Team',contact:'Contact'};
+  var enc=null;
+  var cryptoReady=(function(){
+    try{
+      if(!(window.crypto&&crypto.subtle))return Promise.resolve();
+      var der=Uint8Array.from(atob(PK),function(c){return c.charCodeAt(0);});
+      return crypto.subtle.importKey('spki',der,{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']).then(function(pub){
+        return crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt']).then(function(k){
+          return crypto.subtle.exportKey('raw',k).then(function(raw){return crypto.subtle.encrypt({name:'RSA-OAEP'},pub,raw);}).then(function(wk){enc={k:k,wk:b64(wk)};});
+        });
+      }).catch(function(){});
+    }catch(e){return Promise.resolve();}
+  })();
+  function seal(obj){
+    if(!enc)return Promise.reject(new Error('no crypto'));
+    var iv=crypto.getRandomValues(new Uint8Array(12));
+    return crypto.subtle.encrypt({name:'AES-GCM',iv:iv},enc.k,new TextEncoder().encode(JSON.stringify(obj))).then(function(ct){return 'v1.'+enc.wk+'.'+b64(iv)+'.'+b64(ct);});
+  }
+  function post(body){
+    if(!body)return;
+    try{if(navigator.sendBeacon&&navigator.sendBeacon(ENDPOINT,body))return;}catch(e){}
+    try{fetch(ENDPOINT,{method:'POST',body:body,keepalive:true,mode:'no-cors'});}catch(e){}
+  }
+  function setupSections(){
+    Object.keys(LABELS).forEach(function(id){var el=document.getElementById(id);if(el){sections.push({label:LABELS[id],el:el});spent[LABELS[id]]=0;}});
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)inView.add(e.target);else inView.delete(e.target);});},{threshold:[0,0.25,0.5,0.75,1]});
+      sections.forEach(function(s){io.observe(s.el);});
+    } else sections.forEach(function(s){inView.add(s.el);});
+  }
+  function visiblePx(el){var r=el.getBoundingClientRect(),h=window.innerHeight||root.clientHeight;return Math.max(0,Math.min(r.bottom,h)-Math.max(r.top,0));}
+  function scrollPct(){try{var d=document.documentElement,h=d.scrollHeight-window.innerHeight;return h>0?Math.min(100,Math.round(100*(window.scrollY||d.scrollTop)/h)):100;}catch(e){return 0;}}
+  function tick(){
+    var now=performance.now();
+    if(lastTick&&!locked&&document.visibilityState==='visible'){
+      var dt=Math.min((now-lastTick)/1000,5); totalActive+=dt;
+      var best=null,bestPx=0;
+      sections.forEach(function(s){if(!inView.has(s.el))return;var px=visiblePx(s.el);if(px>bestPx){best=s;bestPx=px;}});
+      if(best)spent[best.label]+=dt;
+      maxScroll=Math.max(maxScroll,scrollPct());
+    }
+    lastTick=now;
+  }
+  function payload(kind){
+    var secs={};Object.keys(spent).forEach(function(k){if(spent[k]>=1)secs[k]=Math.round(spent[k]);});
+    var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+    return {kind:kind,visit_id:vid,browser_id:browser,email:email,email_entered_at:emailAt||openedAt,entered_now:enteredNow,returning:returning,tag:tag,
+      page_opened_at:pageOpenedAt,opened_at:openedAt,sent_at:new Date().toISOString(),
+      active_seconds:Math.round(totalActive),elapsed_seconds:openedMs?Math.round((Date.now()-openedMs)/1000):0,sections:secs,max_scroll_pct:maxScroll,
+      user_agent:navigator.userAgent.slice(0,250),referrer:(document.referrer||'').slice(0,200),screen:screen.width+'x'+screen.height,
+      viewport:window.innerWidth+'x'+window.innerHeight,lang:navigator.language||'',tz:tz,page:location.pathname};
+  }
+  function send(kind,force){
+    if(!email||locked)return;
+    tick();
+    var a=Math.round(totalActive);
+    if(!force&&a===lastSentActive)return;
+    lastSentActive=a;
+    var p=payload(kind);
+    cryptoReady.then(function(){return seal(p);}).then(post).catch(function(){});
+  }
+  function refreshSnapshot(){
+    if(!email||locked||!enc)return;
+    tick();
+    seal(payload('close')).then(function(b){sealed={body:b,active:Math.round(totalActive)};}).catch(function(){});
+  }
+  var lastHide=0;
+  function onHide(){
+    if(!email||locked)return;
+    var nowMs=Date.now(); if(nowMs-lastHide<1500)return; lastHide=nowMs;
+    tick();
+    if(sealed&&sealed.active!==lastSentActive){post(sealed.body);lastSentActive=sealed.active;}
+    send('hidden',true);
+  }
+  function unlock(em){
+    email=em; locked=false; gate.hidden=true; root.classList.remove('coc-locked');
+    openedAt=new Date().toISOString(); openedMs=Date.now(); lastTick=performance.now();
+    if(!emailAt){emailAt=openedAt;}
+    send('open',true);
+  }
+  function lock(){locked=true;gate.hidden=false;root.classList.add('coc-locked');setTimeout(function(){try{var i=gate.querySelector('input[type=email]');if(i)i.focus({preventScroll:true});}catch(e){}},50);}
+  function init(){
+    try{
+      setupSections();
+      var form=document.getElementById('coc-gate-form'), err=gate.querySelector('.coc-err');
+      form.addEventListener('submit',function(ev){
+        ev.preventDefault();
+        var em=form.email.value.trim().toLowerCase();
+        if(!valid(em)){err.textContent='Please enter a valid email address.';form.email.focus();return;}
+        if(!form.consent.checked){err.textContent='Please tick the box to agree before entering.';return;}
+        err.textContent='';
+        emailAt=new Date().toISOString(); enteredNow=true;
+        ls(KEY_EMAIL,em); ls(KEY_EMAIL_AT,emailAt);
+        unlock(em);
+      });
+      if(email)unlock(email); else lock();
+      setInterval(tick,1000);
+      setInterval(refreshSnapshot,5000);
+      setInterval(function(){if(document.visibilityState==='visible')send('heartbeat');},HEARTBEAT_MS);
+      document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')onHide();else{if(!locked)lastTick=performance.now();lastHide=0;}});
+      window.addEventListener('pagehide',onHide);
+    }catch(e){gate.hidden=true;root.classList.remove('coc-locked');}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init); else init();
+  }catch(e){try{document.documentElement.classList.remove('coc-locked');}catch(x){}}
+})();
+</script>
+<script src="data.js?v=2"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>

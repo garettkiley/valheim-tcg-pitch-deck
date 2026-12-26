@@ -58,8 +58,8 @@ function show(c, el){
 if (grid) {
   D.cards.forEach(function(c, i){
     var t = document.createElement('div');
-    t.className = 'tcard rv'; t.style.setProperty('--d', i % 4); t.tabIndex = 0; t.setAttribute('role','button'); t.setAttribute('aria-label', 'Inspect ' + c.name);
-    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp" alt="' + c.name + ' sample card" loading="lazy" width="600" height="800"><span class="glare"></span><span class="tag">' + c.tier.split(' · ')[1] + '</span>';
+    t.className = 'tcard rv fx-' + (c.fx || 'normal'); t.style.setProperty('--d', i % 3); t.tabIndex = 0; t.setAttribute('role','button'); t.setAttribute('aria-label', 'Inspect ' + c.name);
+    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp" alt="' + c.name + ' sample card" loading="lazy" width="600" height="800"><span class="glare"></span><span class="foilsheen"></span><span class="tag">' + c.tier.split(' · ')[1] + '</span>';
     t.addEventListener('click', function(){ show(c, t); if (window.innerWidth < 900) document.getElementById('card-inspector').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); });
     t.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(c, t); } });
     t.addEventListener('pointermove', function(e){
@@ -72,12 +72,12 @@ if (grid) {
     t.addEventListener('pointerleave', function(){ t.classList.remove('tilting'); t.style.transform = ''; });
     grid.appendChild(t);
   });
-  var first = grid.querySelector('.tcard[aria-label="Inspect Eikthyr"]') || grid.firstChild;
-  show(D.cards.filter(function(c){ return c.slug === 'eikthyr'; })[0] || D.cards[0], first);
+  var first = grid.querySelector('.tcard[aria-label="Inspect Grom, Son of Hask"]') || grid.firstChild;
+  show(D.cards.filter(function(c){ return c.slug === 'grom'; })[0] || D.cards[0], first);
 }
 
 /* rarity ladder */
-var lad = document.getElementById('ladder'), lc = ['#cdbfa5','#9fe3ff','#e2b04f','#5cf0ff','#c79b3c','#ffdf96'];
+var lad = document.getElementById('ladder'), lc = ['#cdbfa5','#ff8ad8','#e2b04f','#ffd76a','#5cf0ff','#7ff5d8'];
 if (lad) D.ladder.forEach(function(r, i){
   var d = document.createElement('div'); d.className = 'rung rv'; d.style.setProperty('--c', lc[i] || '#e2b04f'); d.style.setProperty('--d', i);
   d.innerHTML = '<small>' + r.tier.toUpperCase() + '</small><b>' + r.name + '</b><p>' + r.note + '</p>'; lad.appendChild(d);
