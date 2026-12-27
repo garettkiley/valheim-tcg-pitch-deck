@@ -52,6 +52,9 @@ function show(c, el){
   insp.img.src = 'assets/cards/' + c.slug + '.jpg?v=5'; insp.img.alt = c.name + ' card';
   insp.tier.textContent = c.tier; insp.rarity.textContent = c.rarity; insp.name.textContent = c.name; insp.role.textContent = c.role;
   insp.cost.textContent = c.cost; insp.left.textContent = c.left; insp.right.textContent = c.right;
+  var badgeName = function(v){ var m = String(v || '').match(/[A-Za-z]+\s*$/); if (!m) return ''; var w = m[0].trim().toUpperCase(); return (w === 'PWR' || w === 'HP') ? w : w.charAt(0) + w.slice(1).toLowerCase(); };
+  var ll = document.getElementById('ci-left-label'), rl = document.getElementById('ci-right-label');
+  if (ll) ll.textContent = badgeName(c.left); if (rl) rl.textContent = badgeName(c.right);
   insp.tt.textContent = c.trigTitle; insp.tp.textContent = c.text; insp.lore.textContent = c.lore;
   grid.querySelectorAll('.tcard').forEach(function(t){ t.classList.toggle('active', t === el); });
 }
