@@ -598,3 +598,13 @@ footer{background:#050a10}
   .hero .cta-row{margin-top:28px;gap:12px}
   .hero-stats{margin-top:128px!important}
 }
+
+/* v3.2 mobile card grid + inspector dead-center alignment (zero right-edge clipping) */
+@media (max-width:640px){
+  #cards .wrap{padding:0 16px!important;box-sizing:border-box;overflow-x:clip}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 14px!important;width:100%!important;max-width:100%!important;padding:0!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+  .tcard{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box}
+  .card-inspector{grid-template-columns:minmax(0,1fr)!important;padding:18px!important;gap:18px!important;width:100%!important;max-width:100%!important;box-sizing:border-box;margin-left:auto!important;margin-right:auto!important}
+  .ci-art{width:100%!important;max-width:300px!important;margin:0 auto!important}
+  .ci-art img{display:block;width:100%!important;height:auto!important}
+}
