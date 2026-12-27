@@ -84,7 +84,7 @@ window.VALHEIM_DATA = {
     },
     "boss": {
      "cls": "contested",
-     "status": "Eikthyr (5 PWR / 8 HP) summoned at Forsaken Altar!"
+     "status": "Eikthyr (5 PWR / 8 HP) summoned at a Boss Altar!"
     }
    },
    "cap": "Step 02 (Forge & Sail): Fire up your Forge to discount Bronze Atgeir, launch a Karve for Sail evasion, and challenge Eikthyr for your first Forsaken Trophy."
@@ -107,7 +107,7 @@ window.VALHEIM_DATA = {
     },
     "boss": {
      "cls": "claimed",
-     "status": "Eikthyr & The Elder Forsaken Powers active (-1 Raid cost & +1 Comfort)"
+     "status": "Eikthyr & The Elder Forsaken Powers active (-1 Raid cost, minimum 1 Stamina, & +1 Comfort)"
     }
    },
    "cap": "Step 03 (Forsaken Powers Online): Hang defeated Boss Trophies on the Sacrificial Stones to unlock permanent canonical Forsaken Powers."
@@ -194,8 +194,8 @@ window.VALHEIM_DATA = {
    "right": "1 Boss",
    "biome": "Meadows",
    "trigTitle": "Summon a Forsaken Boss",
-   "text": "Vegvisir: When you build this Runestone, summon the next Forsaken Boss at your Sacrificial Stones. Defeat it in Raid to hang its Trophy.",
-   "lore": "Vegvisir Runestone chase: a buildable runestone that calls the next Forsaken Boss to the Sacrificial Stones, etched with a glowing Vegvisir compass. Art: Official Valheim Comics monolith panel (Iron Gate Studio)."
+   "text": "Vegvisir: When you build this Runestone, summon the next Forsaken Boss at a Boss Altar. Defeat it in Raid to hang its Trophy.",
+   "lore": "Vegvisir Runestone chase: a buildable runestone that calls the next Forsaken Boss to a Boss Altar, etched with a glowing Vegvisir compass. Art: Official Valheim Comics monolith panel (Iron Gate Studio)."
   },
   {
    "slug": "stone-golem",
@@ -209,8 +209,8 @@ window.VALHEIM_DATA = {
    "right": "9 HP",
    "biome": "Mountain",
    "trigTitle": "Avalanche Fists",
-   "text": "Avalanche Fists: Attack: Deal 1 damage to each defending unit. Stoneform: Immune to Fire, Frost, Poison, and Spirit. Resistant to Pierce. Very weak to Pickaxe.",
-   "lore": "Video Game Alt Art chase: the official Mountain Stone Golem, a snow-covered boulder construct. Art: Official Valheim Stone Golem render (Valheim Wiki) over an official Mountain capture (Iron Gate Studio)."
+   "text": "Avalanche Fists: Attack: Deal 1 damage to each defending unit. Stoneform: This creature takes 1 less damage from attacks.",
+   "lore": "Video Game Alt Art chase: the official Mountain Stone Golem, a towering boulder construct. Art: Official Valheim Steam screenshot of the Mountain Stone Golem beneath the aurora (Iron Gate Studio)."
   },
   {
    "slug": "grom",

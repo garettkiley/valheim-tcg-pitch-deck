@@ -49,7 +49,7 @@ var insp = { img:'ci-img', tier:'ci-tier', rarity:'ci-rarity', name:'ci-name', r
 Object.keys(insp).forEach(function(k){ insp[k] = document.getElementById(insp[k]); });
 function show(c, el){
   if (!c) return;
-  insp.img.src = 'assets/cards/' + c.slug + '.jpg?v=4'; insp.img.alt = c.name + ' card';
+  insp.img.src = 'assets/cards/' + c.slug + '.jpg?v=5'; insp.img.alt = c.name + ' card';
   insp.tier.textContent = c.tier; insp.rarity.textContent = c.rarity; insp.name.textContent = c.name; insp.role.textContent = c.role;
   insp.cost.textContent = c.cost; insp.left.textContent = c.left; insp.right.textContent = c.right;
   insp.tt.textContent = c.trigTitle; insp.tp.textContent = c.text; insp.lore.textContent = c.lore;
@@ -59,7 +59,7 @@ if (grid) {
   D.cards.forEach(function(c, i){
     var t = document.createElement('div');
     t.className = 'tcard rv fx-' + (c.fx || 'normal'); t.style.setProperty('--d', i % 3); t.tabIndex = 0; t.setAttribute('role','button'); t.setAttribute('aria-label', 'Inspect ' + c.name);
-    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp?v=4" alt="' + c.name + ' sample card" loading="lazy" width="600" height="800"><span class="glare"></span><span class="foilsheen"></span><span class="tag">' + c.tier.split(' · ')[1] + '</span>';
+    t.innerHTML = '<img src="assets/cards/web/' + c.slug + '.webp?v=5" alt="' + c.name + ' sample card" loading="lazy" width="600" height="800"><span class="glare"></span><span class="foilsheen"></span><span class="tag">' + c.tier.split(' · ')[1] + '</span>';
     t.addEventListener('click', function(){ show(c, t); if (window.innerWidth < 900) document.getElementById('card-inspector').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); });
     t.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(c, t); } });
     t.addEventListener('pointermove', function(e){
