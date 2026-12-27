@@ -1,7 +1,7 @@
 window.VALHEIM_DATA = {
  "meta": {
   "ip": "Valheim",
-  "game_title": "Valheim: Tenth World TCG",
+  "game_title": "Valheim: The Trading Card Game",
   "title": "Trial of the Forsaken",
   "set_code": "TOF",
   "base_cards": 120,
@@ -14,32 +14,32 @@ window.VALHEIM_DATA = {
   {
    "tier": "Tier 01",
    "name": "Standard",
-   "note": "Clean print-ready Norse frame showcasing official Valheim comic book art for everyday play."
+   "note": "Official Valheim comic art in a clean Norse frame."
   },
   {
    "tier": "Tier 02",
    "name": "Rainbow Holo Foil",
-   "note": "Prismatic rainbow foil with diagonal spectral sheen, 1 guaranteed per booster pack."
+   "note": "Prismatic rainbow foil, guaranteed in every booster."
   },
   {
    "tier": "Tier 03",
    "name": "Borderless Full Art",
-   "note": "Edge-to-edge official Valheim comic art with floating badges and a dark glass rules panel."
+   "note": "Edge-to-edge comic art with floating stat badges."
   },
   {
    "tier": "Tier 04 Chase",
    "name": "Vegvisir Runestone Chase",
-   "note": "Full art carved runestone with a glowing Vegvisir compass and silver-cyan Norse foil."
+   "note": "Carved runestone art with a glowing Vegvisir compass."
   },
   {
    "tier": "Tier 05 Chase",
    "name": "Video Game Alt Art Chase",
-   "note": "Official in-game Valheim capture celebrating the iconic low-poly art style as a collector throwback."
+   "note": "Official in-game capture of Valheim's low-poly style."
   },
   {
    "tier": "Tier 06 Chase",
    "name": "Valhalla Runic Gold Serialized",
-   "note": "Full-bleed gleaming 24K Valhalla Runic Gold foil, individually numbered 001/100."
+   "note": "Full-art 24K gold foil, numbered 001/100."
   }
  ],
  "phases": [
@@ -64,7 +64,7 @@ window.VALHEIM_DATA = {
      "status": "Sacrificial Stones: 0 / 3 Forsaken Trophies hung"
     }
    },
-   "cap": "Step 01 (Build & Feast): Zero dead land draws. Build a Campfire to raise Comfort, summon Hugin to find a Vegvisir, and slot Queens Jam into your 3-Slot Food Bar."
+   "cap": "Step 01 (Build & Feast): Zero dead land draws. Build a Campfire to raise Comfort, summon Hugin to find a Vegvisir, and tuck Queens Jam under your Avatar."
   },
   {
    "step": "02",
@@ -139,7 +139,7 @@ window.VALHEIM_DATA = {
  "cards": [
   {
    "slug": "crypt-warband",
-   "name": "Crypt Warband",
+   "name": "Burial Chamber Warband",
    "tier": "Tier 01 · Standard",
    "fx": "normal",
    "role": "Black Forest · Creature",
@@ -149,7 +149,7 @@ window.VALHEIM_DATA = {
    "right": "6 HP",
    "biome": "Black Forest",
    "trigTitle": "Shieldwall March",
-   "text": "Shieldwall March: When Crypt Warband attacks a Structure or Burial Chamber, your other Vikings gain +1 PWR until end of turn.",
+   "text": "Shieldwall March: When Burial Chamber Warband attacks a Structure, your other Vikings gain +1 PWR until end of turn.",
    "lore": "Four Viking raiders marching into a Black Forest Burial Chamber, straight from the official Valheim comic book. Art: Official Valheim Comic Book #1 interior splash (Iron Gate / GUNGNIR Books, art by Scott Oakley)."
   },
   {
@@ -165,37 +165,37 @@ window.VALHEIM_DATA = {
    "biome": "Black Forest",
    "trigTitle": "Stagbreaker Slam",
    "text": "Stagbreaker Slam: When The Stagbreaker Rider enters play, deal 2 damage to all opposing Creatures and Stagger 1 defending unit.",
-   "lore": "The bear-pelt rider from Drew Moss's official Valheim #1 cover, finished in full prismatic rainbow holo foil. Art: Official Valheim Comic Book #1 cover art (Iron Gate / GUNGNIR Books, art by Drew Moss)."
+   "lore": "Comic-series tie-in: the bear-pelt rider from Drew Moss's official Valheim #1 cover, finished in prismatic rainbow holo foil. Art: Official Valheim Comic Book #1 cover art (Iron Gate Studio / GUNGNIR Books / MOOD Publishing, art by Drew Moss)."
   },
   {
    "slug": "berserker-fury",
    "name": "Berserker Fury",
    "tier": "Tier 03 · Borderless Full Art",
    "fx": "fullart",
-   "role": "Ashlands · Action: Battle Cry",
+   "role": "Mountain · Action: Battle Cry",
    "rarity": "Rare · TOF 087/120",
    "cost": "3 Stamina",
    "left": "+3 PWR",
    "right": "1 Turn",
-   "biome": "Ashlands",
+   "biome": "Mountain",
    "trigTitle": "Battle Cry",
    "text": "Battle Cry: Your Viking gains +3 PWR and cannot be Staggered until end of turn. If a Forsaken Trophy hangs on your Sacrificial Stones, draw 1 card.",
-   "lore": "Comic-native Battle Cry drawn from the official Valheim comic book, printed edge to edge with floating badges and a dark glass rules panel. Art: Official Valheim Comic Book #1 interior page (Iron Gate / GUNGNIR Books, art by Scott Oakley)."
+   "lore": "Borderless Full Art Battle Cry from the official Valheim comic book, printed edge to edge. Art: Official Valheim Comic Book #1 interior page (Iron Gate Studio / GUNGNIR Books, art by Scott Oakley)."
   },
   {
    "slug": "sacrificial-stones",
-   "name": "The Sacrificial Stones",
+   "name": "Vegvisir Runestone",
    "tier": "Tier 04 · Vegvisir Runestone Chase",
    "fx": "vegvisir",
-   "role": "Meadows · Structure: Altar",
+   "role": "Meadows · Structure: Runestone",
    "rarity": "Mythic · TOF 100/120",
    "cost": "3 Stamina",
    "left": "1 Comfort",
-   "right": "3 Trophies",
+   "right": "1 Boss",
    "biome": "Meadows",
-   "trigTitle": "Trophy Win Condition",
-   "text": "Hang defeated Forsaken Trophies here. Each hung Trophy unlocks its Forsaken Power. When 3 Trophies hang on The Sacrificial Stones, you win the game.",
-   "lore": "Signature Valheim chase: the win condition itself, etched in carved runestone with a glowing Vegvisir compass and silver-cyan foil. Art: Official Valheim Comics monolith panel (Iron Gate Studio)."
+   "trigTitle": "Summon a Forsaken Boss",
+   "text": "Vegvisir: When you build this Runestone, summon the next Forsaken Boss at your Sacrificial Stones. Defeat it in Raid to hang its Trophy.",
+   "lore": "Vegvisir Runestone chase: a buildable runestone that calls the next Forsaken Boss to the Sacrificial Stones, etched with a glowing Vegvisir compass. Art: Official Valheim Comics monolith panel (Iron Gate Studio)."
   },
   {
    "slug": "stone-golem",
@@ -209,23 +209,23 @@ window.VALHEIM_DATA = {
    "right": "9 HP",
    "biome": "Mountain",
    "trigTitle": "Avalanche Fists",
-   "text": "Avalanche Fists: Attack: Deal 1 damage to each defending unit. Stoneform: Piercing weapons deal no damage to Stone Golem.",
-   "lore": "Video Game Alt Art chase: an official in-game Valheim capture honoring the beloved low-poly Mountain biome. Art: Official Valheim in-game capture (Iron Gate Studio, classic low-poly throwback)."
+   "text": "Avalanche Fists: Attack: Deal 1 damage to each defending unit. Stoneform: Immune to Fire, Frost, Poison, and Spirit. Resistant to Pierce. Very weak to Pickaxe.",
+   "lore": "Video Game Alt Art chase: the official Mountain Stone Golem, a snow-covered boulder construct. Art: Official Valheim Stone Golem render (Valheim Wiki) over an official Mountain capture (Iron Gate Studio)."
   },
   {
    "slug": "grom",
-   "name": "Grom, Thunder of Valhalla",
+   "name": "Berserker",
    "tier": "Tier 06 · Valhalla Runic Gold Serialized",
    "fx": "gold24",
-   "role": "Ashlands · Viking Avatar",
-   "rarity": "Serialized 001/100 · TOF 120/120",
+   "role": "Mountain · Viking Avatar",
+   "rarity": "Serialized · TOF 120/120",
    "cost": "Viking Avatar",
    "left": "3 Comfort",
    "right": "22 HP",
-   "biome": "Ashlands",
-   "trigTitle": "Promised Valhalla",
-   "text": "Promised Valhalla: While 2 or more Forsaken Trophies hang on your Sacrificial Stones, your Raid attacks cost 1 less Stamina. Active (3 Stamina, Exhaust): Ready 1 friendly unit.",
-   "lore": "Flagship serialized chase: Grom channeling the lightning-forged runic axe in gleaming 24K Valhalla Runic Gold foil, individually numbered 001/100 to 100/100. Art: Official Valheim Comic Book #1 interior splash (Iron Gate / GUNGNIR Books, art by Scott Oakley)."
+   "biome": "Mountain",
+   "trigTitle": "For Valhalla",
+   "text": "For Valhalla: While 2 or more Forsaken Trophies hang on your Sacrificial Stones, your Raid attacks cost 1 less Stamina (minimum 1 Stamina). Active (3 Stamina, Exhaust): Ready 1 friendly unit.",
+   "lore": "Flagship serialized chase: a Mountain Berserker Viking Avatar in gleaming 24K Valhalla Runic Gold foil, with one serialized 001/100 stamp. Art: Official Valheim Comic Book #1 interior splash (Iron Gate Studio / GUNGNIR Books, art by Scott Oakley)."
   }
  ]
 };

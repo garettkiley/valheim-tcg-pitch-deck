@@ -608,3 +608,26 @@ footer{background:#050a10}
   .ci-art{width:100%!important;max-width:300px!important;margin:0 auto!important}
   .ci-art img{display:block;width:100%!important;height:auto!important}
 }
+
+/* v4 de-clutter + breathing room */
+.s{padding:128px 0}
+.opp-bullets{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px;padding:0}
+.opp-bullets li{padding:14px 16px;border-radius:14px;border:1px solid var(--line);border-left:3px solid var(--gold);background:rgba(14,9,6,.55);color:var(--mut);font-size:15px;line-height:1.45}
+.opp-bullets li b{color:var(--ink)}
+.syn-bullets{grid-template-columns:1fr;align-content:center;margin-top:0}
+.corpse{margin:22px 0 0;padding:16px 20px;border-radius:14px;border:1px solid rgba(226,176,79,.45);background:rgba(14,9,6,.6);color:var(--mut);line-height:1.5}
+.corpse b{color:var(--gold2)}
+.turn-line{margin-bottom:26px}
+.turn-line b{color:var(--gold2)}
+.lanes{margin-top:18px}
+.lanes b{color:var(--gold2)}
+.gtm-lines{list-style:none;display:grid;gap:12px;margin:26px 0 44px;padding:0;counter-reset:g}
+.gtm-lines li{counter-increment:g;padding:16px 18px 16px 56px;position:relative;border-radius:14px;border:1px solid var(--line);background:rgba(14,9,6,.55);color:var(--mut);line-height:1.5}
+.gtm-lines li::before{content:counter(g,decimal-leading-zero);position:absolute;left:18px;top:16px;font-family:'Cinzel',serif;font-weight:900;color:var(--gold2)}
+.gtm-lines b{color:var(--ink)}
+.ks-five{grid-template-columns:repeat(5,1fr)}
+.ks-five .ks-num{font-size:clamp(22px,2vw,30px)}
+.deck p{color:var(--mut);line-height:1.5}
+@media (max-width:1180px){.ks-five{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.opp-bullets{grid-template-columns:1fr}.ks-five{grid-template-columns:1fr 1fr}.s{padding:96px 0}}
+@media (max-width:640px){.s{padding:84px 0}.ks-five{grid-template-columns:1fr}}
