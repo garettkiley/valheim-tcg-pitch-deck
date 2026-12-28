@@ -19,7 +19,7 @@ window.VALHEIM_DATA = {
   {
    "tier": "Tier 02",
    "name": "Rainbow Holo Foil",
-   "note": "Prismatic rainbow foil, guaranteed in every booster."
+   "note": "Prismatic rainbow foil, one of the possible cards in every booster's guaranteed Foil or Collector Tier slot."
   },
   {
    "tier": "Tier 03",
