@@ -669,3 +669,7 @@ footer{background:#050a10}
 /* v7: mobile fan float (10px lift) never reaches the CTA buttons */
 @media (max-width:1180px){.hero-fan-m{margin-top:34px}}
 @media (max-width:640px){.hero-fan-m{margin-top:30px}}
+/* Norse frames preview: keep page tier labels fully below each card so the printed rarity plaque stays visible */
+.card-grid .tcard .tag{bottom:auto!important;top:calc(100% + 10px)!important;transform:translateX(-50%)!important}
+.card-grid{row-gap:62px!important;margin-bottom:44px!important}
+@media (max-width:640px){.card-grid{row-gap:70px!important;margin-bottom:56px!important}}
